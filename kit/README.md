@@ -26,6 +26,11 @@ Commit as nikiachanov-creator <nikiachanov@gmail.com>; push with `git -c push.ne
 - Bible ABC coloring pages (26 letters, ages 3–7): https://www.etsy.com/listing/4629758421/bible-abc-coloring-pages-for-kids
 - He Is Risen Easter activity book (35 pages, 11 coloring pages; pin from mid-January): https://www.etsy.com/listing/4630043191/easter-activity-book-for-kids-he-is
 
+## Amazon paperbacks (by Ever Amen, live; also good pin destinations)
+- The First Christmas, Bible activity book (paperback): https://www.amazon.com/dp/B0HWXH92LZ
+- My Christmas Activity Book (paperback, secular, ages 4–9): https://www.amazon.com/dp/B0HWGM8SVB
+- He Is Risen! and My Bible ABC paperbacks: in KDP review, not live yet.
+
 ## Photos in kit/photos
 nativity_* (The First Christmas book), cards_* (verse cards), abc_* (Bible ABC), easter_* (He Is Risen),
 song_woman_headphones.jpg (song), verse_background.jpg (used by the verse template).
