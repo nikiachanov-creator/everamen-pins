@@ -10,7 +10,7 @@ Commit as nikiachanov-creator <nikiachanov@gmail.com>; push with `git -c push.ne
 - Pinterest channel 6b044cf48541f09ecb76e5d2.
 - Slots: Mon 13:34/20:38, Tue 13:34/20:07, Wed 13:34/14:37, Thu 13:34/20:41, Fri 13:34/16:50, Sat 13:34, Sun 13:34.
 - To schedule a draft: edit_post with mode customScheduled, dueAt (+02:00) AND saveToDraft false.
-- Pinterest needs metadata.pinterest {boardServiceId, title, url}; images by URL.
+- Pinterest needs metadata.pinterest {boardServiceId, title, url}; images by URL: assets [{image:{url:"<raw URL>", metadata:{altText}}}] (upload_asset needs extra Buffer permissions and fails).
 
 ## Boards (own boards only; group boards got ~0 impressions)
 - Christian Christmas 1120200176005770988 (verse pins, nativity)
